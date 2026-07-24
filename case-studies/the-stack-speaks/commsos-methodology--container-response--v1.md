@@ -5,8 +5,8 @@ container: "CommsOS methodology"
 source_prompt: "CORE-PROMPT-premise--os-stacking-demo--portable-paste-in-v1.md"
 version: v1
 date: 2026-07-24
-status: "Draft — pending Creative Director gate review (Crystal Street)"
-audience: "Factland EDU founding cohort"
+status: "Published"
+audience: "Factland EDU"
 license: CC BY-SA 4.0
 ---
 

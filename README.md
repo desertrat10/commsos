@@ -64,7 +64,7 @@ The openness is also a defense. Platform consolidation is racing to productize k
 
 - **[commsos.org](https://commsos.org)** — canonical methodology documentation, maintained as an open resource. There is no product name. Just the methodology.
 - **[Factland Foundation](https://factland.org/)** — a journalist-led 501(c)(3) and the institutional steward of the methodology. Factland holds the methodology as commons infrastructure and is its scaling mechanism: the methodology stays open, and the Foundation carries it into the field through education rather than licensing.
-- **Maintenance** — the methodology is co-created by Crystal Street and Taylor Kendal, and maintained by Crystal Street.
+- **Maintenance** — the methodology is co-created by Crystal Street and Taylor Kendal, and maintained by Crystal.
 
 ---
 

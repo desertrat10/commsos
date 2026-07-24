@@ -4,7 +4,7 @@ document_type: "Container self-description for Factland EDU cohort artifact"
 container_type: "Composting project — no persistent OS attached"
 version: v1
 date: 2026-07-24
-status: "Draft — pending Creative Director gate review (Crystal Street)"
+status: "Published"
 ---
 
 # Tantra Technologist / AI as Yantra

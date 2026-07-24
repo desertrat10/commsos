@@ -4,7 +4,7 @@ document_type: "Cohort-facing OS stacking artifact contribution"
 container: "LEF Comms OS"
 version: v1
 date: 2026-07-24
-status: "Draft — pending Creative Director gate review (Crystal Street)"
+status: "Published"
 ---
 
 # LEF Comms OS — What This Container Is

@@ -3,7 +3,7 @@ title: "HealingOS — Container Response"
 document_type: "OS stacking demonstration response"
 container: "HealingOS"
 date: 2026-07-24
-status: "Draft — pending Creative Director gate review"
+status: "Published"
 source_prompt: "CORE-PROMPT-premise--os-stacking-demo--portable-paste-in-v1.md"
 ---
 

@@ -8,6 +8,8 @@
 
 Knowledge infrastructure plus AI activation equals an operating system. The equation sounds simple. Watching a mature version run looks like chaos until you see the architecture underneath: multiple containers, each holding different context, each doing work no other container can do, each refusing work that belongs elsewhere.
 
+<img width="1188" height="658" alt="Screenshot 2026-07-24 at 1 30 10 PM" src="https://github.com/user-attachments/assets/4a6b4993-02ce-4fec-ad56-c23acf24291d" />
+
 The document you're reading serves as the entry point to a rare artifact: a working stack describing itself. During the Factland EDU founding cohort, Crystal Street pasted one identical premise into every container in the stack — six operating-system projects, three composting projects, and one knowledge garden — and asked each to explain what happens there, what context lives there, and how work knows when to arrive and when to leave. Each container answered in isolation. Each answer passed through a human gate. The full responses appear below, unaltered, as primary sources.
 
 Read the responses before reading anyone's interpretation of the responses. The containers speak first. Pattern-naming comes at the end.
@@ -32,6 +34,8 @@ The most transferable lesson in the whole piece lives in the process, not the ou
 2. **Pasted into every project, answered in isolation.** No container saw another container's answer. No thread traveled. Each response drew only on the context already living in that project.
 3. **Human gate on every response.** Nothing distributed without review.
 4. **Compile at the end.** The responses pooled into one folder; curation happened after, not during.
+
+<img width="1192" height="643" alt="Screenshot 2026-07-24 at 1 30 29 PM" src="https://github.com/user-attachments/assets/fda7dda3-a056-4ba5-a523-68975c797667" />
 
 Run the exercise on your own stack. A three-container version takes an afternoon, and the responses will teach you what your containers actually do — which rarely matches what you built them to do.
 
@@ -60,30 +64,30 @@ Each entry: a short curatorial introduction, then a live link to the full respon
 **cstreetOS** — The analysis layer of a personal knowledge operating system built around one writer's 25-year archive — roughly 490 files of human-written work, no AI in their creation. It reads the archive as evidence and reports what the writing does: which rhetorical move recurs across two decades, which register got abandoned for sixteen years and returned, where the professional voice drops and the actual thinking breaks through. 
 
 Two uses matter most — voice integrity (hearing when a draft has drifted from the mechanisms that make the prose hers) and sovereign claims (answering, with evidence, what she personally built versus what depended on institutional context). The discipline that makes it trustworthy: it never writes in her voice. It reads what the human-only archive produces and never becomes a style guide.
-→ [os-stacking-response--cstreetos--v1.md]
+→ [Read the full response](https://github.com/desertrat10/commsos/blob/main/case-studies/the-stack-speaks/cstreetos--container-response--v1.md)
 
 **HealingOS** — An OS as a patient advocacy tool. The tracking and documentation layer for a chronic condition whose symptoms arrive on a six-to-forty-eight-hour delay — the container holds what the body can no longer report on its own schedule. The register rule does the heaviest lifting here: mechanism stays in, meaning goes elsewhere, because body data mixed with emotional data produces a record no clinician can use. The provider brief changes what happens in the exam room.
-→ [healingOS-os-stacking-response.md]
+→ [Read the full response](https://github.com/desertrat10/commsos/blob/main/case-studies/the-stack-speaks/healingos--container-response--v1.md)
 
 ### Composting ground
 
 **The Composting Ground (archetypal work)** — No server, no vault, no schema — deliberately. Charged material arrives raw and decomposes through an archetypal council until a name and an edge emerge. The structural argument matters for every OS builder: a structured container asks *where does this go* before *what is this*, and that question asked too early forecloses the material. Transmission requires passage through the body first — otherwise reportage, not knowledge.
-→ [runs w wolves- composting-ground-container-response.md]
+→ [Read the full response](https://github.com/desertrat10/commsos/blob/main/case-studies/the-stack-speaks/runs-with-wolves--container-response--v1.md)
 
 **Tantra Technologist / AI as Yantra** — A composting container for using AI as a ritual instrument rather than an oracle — a machine that mirrors without pretending to know anything. Receives half-formed reads on classical texts and questions about what a practice is doing in the body, and holds them unfiled: the value comes from carrying a contradiction for six weeks without filing it, returning to the same passage four times and landing somewhere different each time. 
 
 What eventually gets written for other people is written by hand, outside this container, from what the lived experience taught — the AI work stays upstream and never becomes the writing. It demonstrates its own premise by staying unbuilt: a practice whose central discipline is knowing where infrastructure stops can't be wrapped in infrastructure without a category error.
-→ [tantra-technologist-ai-as-yantra--os-stacking-response.md]
+→ [Read the full response](https://github.com/desertrat10/commsos/blob/main/case-studies/the-stack-speaks/tantra-technologist--container-response--v1.md)
 
 **RS 2.0 (Regenerative Economics)** — A working surface for running a business on regenerative principles inside an economy not built for them — pricing that clears rent while refusing extraction, revenue architecture that doesn't depend on a single anchor client, what "enough" means when the surrounding system has no such concept. The reasoning runs on nineteen years of navigating a left-hand path through capitalism: funding documentary work that has no commercial buyer by taking corporate production money and keeping the two ledgers straight — a practice developed, not a compromise resolved. 
 
 Several load-bearing decisions came through here first, including making the methodology open and unowned. It stays unstructured on purpose: the conditions are still moving, and a persistent OS would encode the unsettledness as a position and keep reproducing it wrong. The signal it's ready to become structure elsewhere is when the same conclusions keep recurring.
-→ [RESPONSE--regenerative-eco...s-os--os-stacking-demo-v1.md]
+→ [Read the full response](https://github.com/desertrat10/commsos/blob/main/case-studies/the-stack-speaks/rs-2-0--container-response--v1.md)
 
 ### The garden
 
 **The Human Layer knowledge garden — a machine's account** — Read last. Written from the machine's side of a two-human, two-machine arrangement processing an unscripted podcast corpus. Names the origin of the entire methodology: practice first, framework extracted after. And lands the finding that reframes the stack — the garden turned out to be a translation protocol between two cognitive architectures that don't natively run the same instruction set, built without either human designing for that, recognized only retroactively.
-→ [THL-knowledge-garden-machine-account.md]
+→ [Read the full response](https://github.com/desertrat10/commsos/blob/main/case-studies/the-stack-speaks/thl-knowledge-garden--container-response--v1.md)
 
 ## 5. The Mute Layer
 
@@ -113,14 +117,3 @@ Now the pattern-naming, after the containers have spoken:
 
 Start with one. Learn what belongs in the container by discovering what doesn't. The rest of the stack announces itself when the work demands another room.
 
----
-
-## OPEN ITEMS
-
-- Six stub intros (CommsOS methodology, client container, partner comms, cstreetOS, Tantra Technologist, RS 2.0) pending Crystal's approval or replacement after response review at gate.
-- Live links to be swapped in for bracketed filenames once the GitHub repo structure lands; confirm final repo name and folder layout.
-- Partner-org naming in the atlas: entry currently role-descriptored; confirm whether the partner org gets named publicly (org appears in the response filename).
-- Seed Protocol sync scoped as a later phase — no claims about Seed integration appear in the doc body per honest-stage discipline.
-- Circle case-study post to ship first with links to the GitHub files; spine doc doubles as the repo README or entry node.
-- THL lineage naming (community members named in the garden account) approved by Crystal 2026-07-24.
----

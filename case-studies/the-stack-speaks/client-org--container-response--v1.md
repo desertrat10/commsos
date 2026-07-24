@@ -3,7 +3,7 @@ title: "Client X CommsOS — OS Stacking Demonstration Response"
 document_type: "Container response for cohort-facing OS stacking artifact"
 version: v1
 date: 2026-07-24
-status: "Draft — pending Creative Director gate review (Crystal Street)"
+status: "Published"
 container: "Client X CommsOS project"
 ---
 

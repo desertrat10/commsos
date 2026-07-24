@@ -42,22 +42,24 @@ Each entry: a short curatorial introduction, then a live link to the full respon
 ### Organizational core
 
 **Factland OS** — The strategy and program-management container for the Factland Foundation. Holds the canonical documents, the honest-stage inventory, and — uniquely — the decision history: not just current state but why current state replaced previous state. Watch for the handoff signal: the moment a question stops being "what should this be" and becomes "make this," the work leaves.
-→ [container-response--factland-os--os-stacking-demo-v1.md]
+→ [Read the full response](https://github.com/desertrat10/commsos/blob/main/case-studies/the-stack-speaks/factland-os--container-response--v1.md)
 
-**CommsOS methodology** — [STUB — Crystal to approve or replace at gate] The curriculum-alignment container, trained on the cohort's learning objectives. Where conversations get checked against the methodology and the compass set at the cohort's start.
-→ [os-stacking-demo--container-...-commsos-methodology-v1.md]
+**CommsOS methodology** — Where the methodology builds itself. The entire CommsOS framework came out of this container: the curriculum taught in cohorts, the public material at commsos.org, and the OS forks adapted for other contexts. It also holds the alignment function — checking cohort conversations against the methodology and the compass set at each cohort's start.
+→ [Read the full response](https://github.com/desertrat10/commsos/blob/main/case-studies/the-stack-speaks/commsos-methodology--container-response--v1.md)
 
 ### Deployed containers
 
-**Client container (anonymized)** — [STUB — Crystal to approve or replace at gate] A CommsOS deployment inside a client organization: the methodology running in someone else's context, under their constraints.
-→ [client-x-commsos--os-stacking-response.md]
+**Client container (anonymized)** — A CommsOS deployment inside a nonprofit organization addressing inequities in the health care industry through regulatory frameworks: the methodology running in someone else's context, under their constraints.
+→ [Read the full response](https://github.com/desertrat10/commsos/blob/main/case-studies/the-stack-speaks/client-org--container-response--v1.md)
 
-**Partner communications container** — [STUB — Crystal to approve or replace at gate] A communications OS running inside a partner organization's context.
-→ [lef-comms-os-container-response.md]
+**LEF communications container (Learning Economy Foundation)** — A commsOS built for the Learning Economy Foundation, whose president, Taylor Kendal, co-created the CommsOS Methodology — the methodology running inside one of its own authors' organizations. Holds a three-voice architecture (CEO, President, Organization) with ordered rules for which voice carries which piece, plus a forbidden-pattern library
+→ [Read the full response](https://github.com/desertrat10/commsos/blob/main/case-studies/the-stack-speaks/client-org--container-response--v1.md)
 
 ### Personal practice
 
-**cstreetOS** — [STUB — Crystal to approve or replace at gate] Crystal's personal operating system: the writing practice, the pattern reads, the bucket where uncategorized artifacts land until they find their place.
+**cstreetOS** — The analysis layer of a personal knowledge operating system built around one writer's 25-year archive — roughly 490 files of human-written work, no AI in their creation. It reads the archive as evidence and reports what the writing does: which rhetorical move recurs across two decades, which register got abandoned for sixteen years and returned, where the professional voice drops and the actual thinking breaks through. 
+
+Two uses matter most — voice integrity (hearing when a draft has drifted from the mechanisms that make the prose hers) and sovereign claims (answering, with evidence, what she personally built versus what depended on institutional context). The discipline that makes it trustworthy: it never writes in her voice. It reads what the human-only archive produces and never becomes a style guide.
 → [os-stacking-response--cstreetos--v1.md]
 
 **HealingOS** — An OS as a patient advocacy tool. The tracking and documentation layer for a chronic condition whose symptoms arrive on a six-to-forty-eight-hour delay — the container holds what the body can no longer report on its own schedule. The register rule does the heaviest lifting here: mechanism stays in, meaning goes elsewhere, because body data mixed with emotional data produces a record no clinician can use. The provider brief changes what happens in the exam room.
@@ -68,10 +70,14 @@ Each entry: a short curatorial introduction, then a live link to the full respon
 **The Composting Ground (archetypal work)** — No server, no vault, no schema — deliberately. Charged material arrives raw and decomposes through an archetypal council until a name and an edge emerge. The structural argument matters for every OS builder: a structured container asks *where does this go* before *what is this*, and that question asked too early forecloses the material. Transmission requires passage through the body first — otherwise reportage, not knowledge.
 → [runs w wolves- composting-ground-container-response.md]
 
-**Tantra Technologist / AI as Yantra** — [STUB — Crystal to approve or replace at gate] The lineage-work container, where AI functions as a structured field for practice rather than a processing surface. Receives material the composting ground has already broken down.
+**Tantra Technologist / AI as Yantra** — A composting container for using AI as a ritual instrument rather than an oracle — a machine that mirrors without pretending to know anything. Receives half-formed reads on classical texts and questions about what a practice is doing in the body, and holds them unfiled: the value comes from carrying a contradiction for six weeks without filing it, returning to the same passage four times and landing somewhere different each time. 
+
+What eventually gets written for other people is written by hand, outside this container, from what the lived experience taught — the AI work stays upstream and never becomes the writing. It demonstrates its own premise by staying unbuilt: a practice whose central discipline is knowing where infrastructure stops can't be wrapped in infrastructure without a category error.
 → [tantra-technologist-ai-as-yantra--os-stacking-response.md]
 
-**RS 2.0** — [STUB — Crystal to approve or replace at gate] The resource-stewardship container: pricing, money patterns, and the old scarcity scripts, worked as material rather than managed as symptoms.
+**RS 2.0 (Regenerative Economics)** — A working surface for running a business on regenerative principles inside an economy not built for them — pricing that clears rent while refusing extraction, revenue architecture that doesn't depend on a single anchor client, what "enough" means when the surrounding system has no such concept. The reasoning runs on nineteen years of navigating a left-hand path through capitalism: funding documentary work that has no commercial buyer by taking corporate production money and keeping the two ledgers straight — a practice developed, not a compromise resolved. 
+
+Several load-bearing decisions came through here first, including making the methodology open and unowned. It stays unstructured on purpose: the conditions are still moving, and a persistent OS would encode the unsettledness as a position and keep reproducing it wrong. The signal it's ready to become structure elsewhere is when the same conclusions keep recurring.
 → [RESPONSE--regenerative-eco...s-os--os-stacking-demo-v1.md]
 
 ### The garden
@@ -81,7 +87,7 @@ Each entry: a short curatorial introduction, then a live link to the full respon
 
 ## 5. The Mute Layer
 
-None of the above runs on Claude alone. The substrate:
+None of the above runs on Claude alone. And all are designed to work with any AI model. Crystal plans on moving this entire infrastructure onto local models in the coming months. The substrate:
 
 **Obsidian** functions as the interface, not the database. No drive lives inside the app — just a reading and writing surface over plain folders of markdown files. The same folder that triggers digital-asset-management dread in Finder becomes legible as a graph: here's where the note lives, here's what connects to what.
 

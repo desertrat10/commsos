@@ -53,7 +53,6 @@ The organizing principle: **depth means protection.** The deeper the layer, the 
 ---
 
 <img width="714" height="716" alt="Screenshot 2026-07-24 at 4 58 10 PM" src="https://github.com/user-attachments/assets/b8354ed8-101e-4288-be02-b8017508bc9a" />
-<img width="715" height="715" alt="Screenshot 2026-07-24 at 4 58 19 PM" src="https://github.com/user-attachments/assets/d884ff0f-1887-411c-b90e-10dc1d23e5c9" />
 
 ## The custody rule
 

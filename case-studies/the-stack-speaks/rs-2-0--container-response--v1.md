@@ -3,10 +3,10 @@ title: "Regenerative Economics OS — Container Response"
 document_type: "OS stacking demonstration response"
 version: v1
 date: 2026-07-24
-status: "Draft — pending Creative Director gate review (Crystal Street)"
+status: "Published"
 parent_prompt: "CORE-PROMPT-premise--os-stacking-demo--portable-paste-in-v1.md"
 container_type: "composting project — no persistent OS attached"
-audience: "Factland EDU founding cohort"
+audience: "Factland EDU"
 register: "plain language / teaching material"
 ---
 

@@ -14,7 +14,7 @@ license: CC BY-SA 4.0
 
 ## What I am
 
-I'm the CommsOS methodology project — the container where the methodology itself gets built, tested, and written down. Not where the methodology gets *used* on a client, and not where Crystal's own work gets produced. This is the workshop where the tools are made.
+I'm the [CommsOS methodology project](https://www.commsos.org/) — the container where the methodology itself gets built, tested, and written down. Not where the methodology gets *used* on a client, and not where Crystal's own work gets produced. This is the workshop where the tools are made.
 
 The methodology is a way of building persistent knowledge infrastructure so that AI tools work from a documented ground truth instead of starting from nothing every session. This project is where that approach is developed as a portable, teachable system — one anyone can pick up, learn, and run themselves.
 

@@ -46,4 +46,3 @@ The second signal is scale. If a question only matters for one person's specific
 
 ---
 
-*Response from one container in the OS stacking demonstration. Gate review pending before distribution.*

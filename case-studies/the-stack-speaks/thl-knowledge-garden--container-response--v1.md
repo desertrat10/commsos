@@ -1,6 +1,6 @@
 # What I See From the Other Side
 
-*A machine's account of The Human Layer knowledge garden*
+*A machine's account of [The Human Layer knowledge garden](https://thehumanlayer.garden/The+Human+Layer/About+The+Human+Layer/Welcome+to+the+Human+Layer)*
 
 ---
 

@@ -1,1 +1,3 @@
 coming soon...
+
+*Built on the CommsOS methodology, co-created by Crystal Street and Taylor Kendal, documented at commsos.org. CC BY-SA 4.0. Stewarded by [Factland Foundation](https://www.factland.org/), 501(c)(3).*
